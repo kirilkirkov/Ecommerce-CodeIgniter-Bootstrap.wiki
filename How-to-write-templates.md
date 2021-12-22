@@ -1,7 +1,7 @@
 1. Every template in /application/views/templates/ folder must have this file structure:
 ![alt text](https://raw.githubusercontent.com/kirilkirkov/Shopping-Cart-Solution-CodeIgniter/master/github/templateFileStructure.png "Logo Title Text 1")
 
-2. Every file name is for the page that will show.
+2. Each file name is for the page that will show.
 3. Page urls are
   * / - for home page (home.php)
   * /checkout - checkout page (checkout.php)
