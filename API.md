@@ -6,7 +6,7 @@ Hello. Api usage is very simple. There is list with available calls:
 * http://yourshop.com/api/product/11/delete - Delete product with ID - 11. Method must be DELETE.
 
 ### set product array built
-`Array
+```Array
 (
 
     [translations] => Array
@@ -57,7 +57,8 @@ Hello. Api usage is very simple. There is list with available calls:
     [in_slider] => 0
     [position] => 1
     [image] => image.jpg
-)`
+)
+```
 
 You can get another format from api response when set GET FORMAT - **?format=json/array/csv/html/jsonp/php/serialized/xml**
 
